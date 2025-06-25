@@ -1,0 +1,47 @@
+{
+  "name": "monad-nft-minter",
+  "version": "1.0.0",
+  "description": "Advanced NFT Minting CLI for Monad Testnet with multi-wallet support",
+  "main": "monad-nft-minter.js",
+  "bin": {
+    "monad-nft": "./monad-nft-minter.js"
+  },
+  "scripts": {
+    "start": "node monad-nft-minter.js",
+    "install-global": "npm install -g .",
+    "single-mint": "node monad-nft-minter.js --mode single",
+    "multi-mint": "node monad-nft-minter.js --mode multi"
+  },
+  "keywords": [
+    "monad",
+    "nft",
+    "minting",
+    "cli",
+    "blockchain",
+    "testnet",
+    "ethereum",
+    "evm"
+  ],
+  "author": "Monad NFT Minter CLI",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "ethers": "^5.7.2",
+    "chalk": "^4.1.2",
+    "figlet": "^1.7.0",
+    "ora": "^5.4.1",
+    "axios": "^1.6.2",
+    "inquirer": "^8.2.6"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/monad-nft-minter"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/monad-nft-minter/issues"
+  },
+  "homepage": "https://github.com/your-username/monad-nft-minter#readme"
+}
